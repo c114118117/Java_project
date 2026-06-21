@@ -1,0 +1,15 @@
+c-t-101,上衣,純色棉質T恤,299,product_imgs/white_tshirt.png,百搭純色款，透氣舒適面料，四季皆宜,黑色|炭灰色|白色|淡奶茶|礦古藍,XS|S|M|L|XL|XXL
+c-t-102,上衣,條紋長袖上衣,450,product_imgs/stripe_top.png,經典條紋設計，舒適百搭,藍白條紋|黑白條紋|深藍白條紋,XS|S|M|L|XL
+c-t-103,上衣,格紋短袖襯衫,580,product_imgs/plaid_shirt.png,多色格紋設計，休閒正式兩用,藍格紋|黃格紋|綠格紋|棕格紋,S|M|L|XL|XXL
+c-t-104,上衣,針織POLO毛衣,760,product_imgs/knit_sweater.png,翻領針織設計，柔軟舒適保暖,駝色|淺灰色|黑色,XS|S|M|L|XL
+c-b-201,褲子,寬版牛仔褲,890,product_imgs/black_jeans.png,寬鬆版型，鬆緊腰設計，舒適有型,藍色水洗|深灰水洗,26|27|28|29|30|31|32
+c-b-202,褲子,休閒長褲,680,product_imgs/khaki_pants.png,鬆緊腰設計，商務休閒兩用,深灰色|卡其色|黑色,S|M|L|XL|XXL
+c-b-203,褲子,寬版西裝褲,750,product_imgs/white_widepants.png,高腰直筒版型，垂墜感佳,米白色|軍綠色|深灰色|黑色,XS|S|M|L|XL
+c-b-204,褲子,運動短褲,380,product_imgs/sport_shorts.png,棉質抽繩設計，透氣舒適,黑色|深灰色|淺灰色|卡其色|白色,S|M|L|XL|XXL
+c-d-301,洋裝,無袖連身裙,1200,product_imgs/floral_dress.png,簡約無袖設計，優雅百搭,米白色|卡其色|黃綠色|深藍色|黑色,XS|S|M|L|XL
+c-d-302,洋裝,蓬蓬小禮服,1580,product_imgs/black_dress.png,層次蓬蓬裙擺，優雅氣質,黑色,XS|S|M|L|XL
+c-d-303,洋裝,A字長裙,680,product_imgs/plaid_skirt.png,A字版型附腰帶，清新文青風,米白色,XS|S|M|L
+c-s-401,配件,皮革托特包,380,product_imgs/tote_bag.png,簡約皮革質感，大容量肩背包,棕色|淺綠色,FREE
+c-s-402,配件,軟皮肩背包,1280,product_imgs/leather_bag.png,柔軟荔枝紋皮革，大容量設計,深灰色|米棕色,FREE
+c-s-403,配件,漁夫帽,320,product_imgs/baseball_cap.png,休閒百搭漁夫帽，遮陽防曬,卡其色|黑色,FREE
+c-s-404,配件,針織圍巾,450,product_imgs/knit_scarf.png,柔軟保暖針織材質，多種圍法,駝色|米白色|深棕色,FREE
